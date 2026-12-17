@@ -7,9 +7,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "elitesmp.plux.gg",
-    "port": 25565,
-    "version": "26.1.2"
+    "ip": "148.113.0.95",
+    "port": 26084,
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
